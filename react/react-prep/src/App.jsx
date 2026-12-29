@@ -3,7 +3,9 @@ import StudentCard from "./StudentCard";
 import Header from "./Header.jsx";
 import Home from "./Home.jsx";
 import Footer from "./Footer.jsx";
+import Card from "./Card.jsx";
 function App() {
+  const isLoggedIn = false;
   const name = "akif";
   const regNo = "FA24-BSE-129";
   const semester = 5;
@@ -11,7 +13,15 @@ function App() {
 
   return (
     <>
-    <Header />
+    
+       <Header />
+
+      <div> 
+      {isLoggedIn 
+      ? <h1> Dashboard</h1> 
+      : <h1>Please Login</h1> 
+      } 
+      </div>
       <h1 style={{color: "pink", backgroundColor: "black"}}>My details</h1>
       <h1>My name is: {name}</h1>
       <h2>My reg no is {regNo}</h2>
@@ -22,9 +32,11 @@ function App() {
       <StudentCard />
       
       <Home />
+
+      < Card/>
       <Footer />
     </>
-  )
+  );
 }
 
 export default App
