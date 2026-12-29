@@ -4,6 +4,9 @@ import Header from "./Header.jsx";
 import Home from "./Home.jsx";
 import Footer from "./Footer.jsx";
 import Card from "./Card.jsx";
+import Product from "./Product.jsx";
+import CardTest from "./CardTest.jsx";
+
 function App() {
   const isLoggedIn = false;
   const name = "akif";
@@ -29,11 +32,23 @@ function App() {
       <h1>my cgpa is {cgpa}</h1>
       <h1>{cgpa + 0.1}</h1>
       <ComponentName />
-      <StudentCard />
+      <StudentCard name="Ali" cgpa={3.7} />
+      <StudentCard name="Sara" cgpa={3.9} />
+      <Product name="ball" price={100} inStock={true} test="hello" />
       
       <Home />
 
       < Card/>
+      <CardTest title="Student Profile">
+        <div style={{color:"black", backgroundColor: "white", borderRadius:"50px", height: "100px", width: "100px"}}>P</div>
+        <p>Akif Naveed</p>
+        <button>Edit Profile</button>
+      </CardTest>
+
+      <CardTest title="Academic Record">
+        <p>CGPA: 3.70</p>
+        <p>Semester: 5</p>
+      </CardTest>
       <Footer />
     </>
   );

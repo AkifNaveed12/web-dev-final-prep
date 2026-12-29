@@ -1,10 +1,10 @@
-function StudentCard() {
+function StudentCard({ name, cgpa }) {
   return (
     <div>
-      <h2>Hamza Ali</h2>
-      <p>BS Software Engineering</p>
-      <p>Semester 5</p>
+      <h2>{name}</h2>
+      <p>CGPA: {cgpa}</p>
     </div>
   );
 }
+
 export default StudentCard
