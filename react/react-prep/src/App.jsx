@@ -6,6 +6,9 @@ import Footer from "./Footer.jsx";
 import Card from "./Card.jsx";
 import Product from "./Product.jsx";
 import CardTest from "./CardTest.jsx";
+import Event from "./Event.jsx";
+import Students from "./Students.jsx";
+
 
 function App() {
   const isLoggedIn = false;
@@ -49,6 +52,8 @@ function App() {
         <p>CGPA: 3.70</p>
         <p>Semester: 5</p>
       </CardTest>
+      <Event/>
+      <Students />
       <Footer />
     </>
   );
