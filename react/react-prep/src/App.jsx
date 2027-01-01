@@ -8,6 +8,12 @@ import Product from "./Product.jsx";
 import CardTest from "./CardTest.jsx";
 import Event from "./Event.jsx";
 import Students from "./Students.jsx";
+import Anchor from "./Anchor.jsx";
+import Counter from "./Counter.jsx";
+import Visible from "./Visible.jsx";
+import Quantity from "./Quantity.jsx";
+import BookUpdate from "./BookUpdate.jsx";
+
 
 
 function App() {
@@ -54,6 +60,11 @@ function App() {
       </CardTest>
       <Event/>
       <Students />
+      <Anchor />
+      <Counter/>
+      <Visible/>
+      <Quantity/>
+      <BookUpdate />
       <Footer />
     </>
   );
